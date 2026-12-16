@@ -124,7 +124,7 @@ a.wortmarke{display:inline-block; color:inherit; text-decoration:none}
 }
 .fuss .wortmarke span{font-size:15px; letter-spacing:.18em}
 .fuss-links{margin:16px 0 0; font-size:15px}
-.fuss-links a{color:var(--beige); text-underline-offset:4px}
+.fuss-links a{display:inline-block; margin-right:22px; color:var(--beige); text-underline-offset:4px}
 .fuss-links a:hover{color:#fff}
 
 /* ---------- Ab Tablet aufwärts ------------------------------------------ */
