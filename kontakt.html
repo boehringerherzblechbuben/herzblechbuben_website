@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anfrage – Böhringer Herzblechbuben</title>
+<meta name="description" content="Anfrage für einen Auftritt der Böhringer Herzblechbuben.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="wortmarke" href="index.html">Böhringer<span>Herzblechbuben</span></a>
+</header>
+
+<main>
+
+  <section class="seitenkopf">
+    <div class="inhalt">
+      <h1>Anfrage</h1>
+    </div>
+  </section>
+
+  <section class="abschnitt">
+    <div class="inhalt schmal">
+      <p class="kleintitel">Schreibt uns</p>
+      <h2>Ihr plant etwas mit Blasmusik?</h2>
+      <p>Je mehr ihr uns schon sagen könnt, desto schneller können wir antworten.
+         Pflichtfelder sind mit einem Stern gekennzeichnet, alles andere ist freiwillig.</p>
+
+      <form class="formular" action="kontakt.php" method="post">
+
+        <div class="feld">
+          <label for="name">Name <span class="pflicht">*</span></label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+
+        <div class="feld">
+          <label for="email">E-Mail-Adresse <span class="pflicht">*</span></label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+
+        <div class="feld">
+          <label for="telefon">Telefonnummer</label>
+          <input type="tel" id="telefon" name="telefon" autocomplete="tel">
+        </div>
+
+        <div class="feld">
+          <label for="anlass">Art der Veranstaltung</label>
+          <select id="anlass" name="anlass">
+            <option value="">Bitte auswählen</option>
+            <option>Frühschoppen</option>
+            <option>Feierabendhock</option>
+            <option>Vereinsfest</option>
+            <option>Zeltfest</option>
+            <option>Hochzeit</option>
+            <option>Geburtstag</option>
+            <option>Jubiläum</option>
+            <option>Firmenfeier</option>
+            <option>Sonstiges</option>
+          </select>
+        </div>
+
+        <div class="feld-paar">
+          <div class="feld">
+            <label for="datum">Datum</label>
+            <input type="date" id="datum" name="datum">
+          </div>
+          <div class="feld">
+            <label for="beginn">Spielbeginn</label>
+            <input type="time" id="beginn" name="beginn">
+          </div>
+        </div>
+
+        <div class="feld">
+          <label for="dauer">Spieldauer</label>
+          <select id="dauer" name="dauer">
+            <option value="">Bitte auswählen</option>
+            <option>1 Stunde</option>
+            <option>2 Stunden</option>
+            <option>3 Stunden</option>
+            <option>4 Stunden</option>
+          </select>
+        </div>
+
+        <div class="feld">
+          <label for="ort">Veranstaltungsort</label>
+          <input type="text" id="ort" name="ort" placeholder="PLZ und Ort">
+        </div>
+
+        <div class="feld">
+          <label for="nachricht">Nachricht <span class="pflicht">*</span></label>
+          <textarea id="nachricht" name="nachricht" rows="6" required></textarea>
+        </div>
+
+        <!-- Spamfalle: für Menschen unsichtbar, Bots füllen sie aus -->
+        <div class="falle" aria-hidden="true">
+          <label for="website">Website</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="feld-haken">
+          <input type="checkbox" id="einwilligung" name="einwilligung" required>
+          <label for="einwilligung">Ich bin damit einverstanden, dass meine Angaben zur
+            Bearbeitung der Anfrage verarbeitet werden. Näheres in der
+            <a href="datenschutz.html">Datenschutzerklärung</a>. <span class="pflicht">*</span></label>
+        </div>
+
+        <button type="submit" class="knopf">Anfrage senden</button>
+
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="fuss">
+  <div class="inhalt">
+    <p class="wortmarke"><span>Böhringer Herzblechbuben</span></p>
+    <p class="fuss-links">
+      <a href="kontakt.html">Anfrage</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
