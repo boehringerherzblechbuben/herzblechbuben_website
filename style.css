@@ -70,6 +70,7 @@ p:last-child{margin-bottom:0}
   background:var(--dunkelbraun);
   color:var(--beige);
 }
+a.wortmarke{display:inline-block; color:inherit; text-decoration:none}
 
 /* Begrüßung auf ruhiger Farbfläche – hier kann später ein Foto hinein */
 .hero{
@@ -84,6 +85,14 @@ p:last-child{margin-bottom:0}
   font-size:clamp(17px, 4.2vw, 21px);
   color:var(--beige);
 }
+
+/* Kopfbereich der Unterseiten: gleiche Fläche, kleiner */
+.seitenkopf{
+  padding:46px 0 42px;
+  background:var(--waldgruen);
+  color:var(--beige-hell);
+}
+.seitenkopf h1{font-size:clamp(30px, 7vw, 46px)}
 
 .abschnitt{padding:72px 0}
 
@@ -101,12 +110,22 @@ p:last-child{margin-bottom:0}
 }
 .abschnitt p{color:var(--grau)}
 
+/* Impressum, später Datenschutz: kleinere Zwischentitel */
+.rechtstext h2{
+  margin:30px 0 7px;
+  font-size:19px;
+}
+.rechtstext h2:first-child{margin-top:0}
+
 .fuss{
   padding:34px 0;
   background:var(--dunkelbraun);
   color:var(--beige);
 }
 .fuss .wortmarke span{font-size:15px; letter-spacing:.18em}
+.fuss-links{margin:16px 0 0; font-size:15px}
+.fuss-links a{color:var(--beige); text-underline-offset:4px}
+.fuss-links a:hover{color:#fff}
 
 /* ---------- Ab Tablet aufwärts ------------------------------------------ */
 @media (min-width:700px){
