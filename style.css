@@ -1,0 +1,117 @@
+/* =========================================================================
+   Böhringer Herzblechbuben
+   1  Farben, Schriften, Maße
+   2  Grundlagen
+   3  Bausteine
+   ========================================================================= */
+
+/* ---------- 1. Farben, Schriften, Maße ---------------------------------- */
+:root{
+  --beige:#f3efe5;
+  --beige-hell:#fcfbf7;
+  --taupe:#a08675;
+  --waldgruen:#4a5c3c;
+  --dunkelbraun:#2e261d;
+  --grau:#6b675f;
+
+  --schrift-titel:Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --schrift-text:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --breite:1420px;
+  --breite-schmal:720px;
+  --rand:24px;
+}
+
+/* ---------- 2. Grundlagen ----------------------------------------------- */
+*,*::before,*::after{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:var(--beige-hell);
+  color:var(--dunkelbraun);
+  font-family:var(--schrift-text);
+  font-size:17px;
+  line-height:1.7;
+}
+
+h1,h2{
+  margin:0;
+  font-family:var(--schrift-titel);
+  font-weight:400;
+  line-height:1.15;
+}
+
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+
+.inhalt{
+  max-width:var(--breite);
+  margin:0 auto;
+  padding-left:var(--rand);
+  padding-right:var(--rand);
+}
+.inhalt.schmal{max-width:var(--breite-schmal)}
+
+/* ---------- 3. Bausteine ------------------------------------------------ */
+
+/* Wortmarke: zweizeilig, Ortsname kleiner darüber */
+.wortmarke{
+  margin:0;
+  font-family:var(--schrift-titel);
+  font-size:15px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  line-height:1.4;
+}
+.wortmarke span{display:block; font-size:21px; letter-spacing:.1em}
+
+.kopf{
+  padding:22px var(--rand);
+  background:var(--dunkelbraun);
+  color:var(--beige);
+}
+
+/* Begrüßung auf ruhiger Farbfläche – hier kann später ein Foto hinein */
+.hero{
+  padding:92px 0 84px;
+  background:var(--waldgruen);
+  color:var(--beige-hell);
+}
+.hero h1{font-size:clamp(40px, 11vw, 92px)}
+.vorspann{
+  max-width:34em;
+  margin-top:20px;
+  font-size:clamp(17px, 4.2vw, 21px);
+  color:var(--beige);
+}
+
+.abschnitt{padding:72px 0}
+
+.kleintitel{
+  margin:0 0 10px;
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.17em;
+  text-transform:uppercase;
+  color:var(--taupe);
+}
+.abschnitt h2{
+  margin-bottom:22px;
+  font-size:clamp(27px, 6.5vw, 38px);
+}
+.abschnitt p{color:var(--grau)}
+
+.fuss{
+  padding:34px 0;
+  background:var(--dunkelbraun);
+  color:var(--beige);
+}
+.fuss .wortmarke span{font-size:15px; letter-spacing:.18em}
+
+/* ---------- Ab Tablet aufwärts ------------------------------------------ */
+@media (min-width:700px){
+  body{font-size:18px}
+  .kopf{padding:28px var(--rand)}
+  .hero{padding:150px 0 130px}
+  .abschnitt{padding:110px 0}
+}
