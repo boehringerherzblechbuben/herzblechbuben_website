@@ -1,65 +1,44 @@
 # Herzblechbuben Website
 
-Sieben handgeschriebene HTML-Seiten, kein Build-Prozess, kein Framework.
-Deployment über GitHub Pages (öffentliches Repository).
+Website der Band Herzblechbuben. Statische Seite, gehostet über GitHub Pages
+(öffentliches Repository, eigene Domain). Ziel: modern, professionell, responsiv,
+und so schlank, dass jede Datei schnell zu lesen und zu bearbeiten ist.
 
-## Dateien
-```
-index.html          Startseite (Hero, Teaser, Bild-Text, Schlussaufruf)
-ueber-uns.html      Vorstellung (Einleitung + Personenraster)
-termine.html        Terminliste
-downloads.html      Downloadkarten
-kontakt.html        Kontakt (Bild-Text + Kontaktdaten)
-impressum.html      Pflichtangaben nach § 5 DDG
-datenschutz.html    Hinweise nach Art. 13 DSGVO
-style.css           gemeinsames Stylesheet für ALLE Seiten
-script.js           Mobilmenü + Zurück-nach-oben
-images/             Platzhalterbilder (SVG), noch zu ersetzen
-```
+## Technik
+- Reines HTML, CSS und JavaScript. Kein Framework, kein Build-Prozess, kein npm.
+- Ein gemeinsames `style.css` für alle Seiten, optional ein kleines `script.js`.
+- Bilder in `images/`, Downloads (z. B. PDFs) in `downloads/`.
 
-## Designsystem
-- Einspaltiges, gestapeltes Layout
-- Farben: Beige, Taupe, Waldgrün, Dunkelbraun, Grau
+## Oberste Regel: schlank bleiben
+- Nur Code schreiben, der gerade gebraucht wird. Keine Vorlagen, Themes oder
+  Baukästen übernehmen, keine "für später" vorbereiteten Klassen.
+- Keine externen Bibliotheken (kein jQuery, keine Slider-, Icon- oder
+  Animations-Pakete). Was nötig ist, wird mit ein paar Zeilen eigenem Code gelöst.
+- Unbenutztes CSS und JS sofort entfernen.
+- Neue Datei, Abhängigkeit oder externer Dienst nur nach Rückfrage bei Pascal.
+- Lieber eine einfache Lösung als eine clevere.
+
+## Design
+- Einspaltiges, gestapeltes Layout, Inhaltsbreite max. 1420px
+- Farben: Beige, Taupe, Waldgrün, Dunkelbraun, Grau, als CSS-Variablen
+  ganz oben in `style.css` definiert und nur dort geändert
 - Eckige Buttons, keine abgerundeten Ecken
-- Container 1420px
-- Schriften über Google Fonts
+- Mobil zuerst denken, alles muss auf dem Handy gut funktionieren
 
-## Bausteine
-| Klasse | Zweck |
-|---|---|
-| `.hero` | Kopfbereich über volle Bildschirmhöhe; `.seitenkopf` = Variante der Unterseiten |
-| `.section` | normaler Abschnitt; `.is-tinted` = leicht abgesetzt, `.has-bild` = mit Hintergrundbild |
-| `.wrap` | Inhaltsbreite 1420px; `.is-narrow` = 1000px für Fließtext |
-| `.band` | farbiges Trennband zwischen Abschnitten |
-| `.grid` + `.grid-2/3/4` | Raster, bricht auf Mobil automatisch um |
-| `.split` | Bild neben Text; `.is-reverse` dreht die Seiten |
-| `.button` | Umriss-Button; `.is-small`, `.is-light` (für dunkle Flächen) |
-| `.teaser` | Kachel auf der Startseite |
-| `.person` | Personenkarte auf ueber-uns.html |
-| `.termin` | eine Zeile der Terminliste |
-| `.download` | eine Downloadkarte |
-| `.rechtstext` | Gliederung in Impressum und Datenschutz |
-| `.ph-badge`, `.ph-box`, `.ph-text` | Platzhalter-Markierung, beim Befüllen entfernen |
+## Recht und Datenschutz (deutsches Recht)
+- Impressum nach § 5 DDG, Datenschutzerklärung nach Art. 13 DSGVO.
+  Rechtstexte nicht erfinden, sondern von Pascal geprüft einsetzen.
+- Schriften lokal hosten, nichts von Google-Servern laden.
+- Keine eingebetteten Dienste ohne Rückfrage (z. B. YouTube, Google Maps, Kalender).
+- Keine privaten Kontaktdaten außer den Pflichtangaben im Impressum.
+- E-Mail-Adressen nie als Klartext-mailto einbauen.
+- Kontaktformular über Formspree.
 
 ## Bilder
-Hero, Seitenkopf, Trennband und Hintergrund werden über Tokens in style.css gesetzt:
-`--bild-hero`, `--bild-seitenkopf`, `--bild-band`, `--bild-hintergrund`.
-Inhaltsbilder (`inhalt-*`, `portrait-*`, `logo-*`, `icon`) stehen direkt im HTML per `src`.
-Am einfachsten: eigene Datei mit demselben Namen in `images/` legen.
+- Vor dem Hochladen auf max. 1600px Breite verkleinern.
+- Immer sinnvolle alt-Texte vergeben.
 
-## Navigation
-Steht in jeder HTML-Datei zweimal (Hauptmenü + Mobilmenü).
-Wer Seiten hinzufügt oder umbenennt, muss beides anpassen.
-
-## Regeln
-- Gesamtes CSS in der gemeinsamen style.css, keine <style>-Blöcke in den HTML-Dateien.
-  (Ersetzt die frühere Inline-Regel: bei sieben Seiten müsste der Block sonst
-  siebenmal gepflegt werden.)
-- Farben, Schriften und Maße ausschließlich über die Design-Tokens unter
-  „1. Design-Tokens" in style.css ändern, nicht verstreut im Stylesheet
-- Deutsches Recht: Impressum nach § 5 DDG, Datenschutz nach Art. 13 DSGVO
-- Keine privaten Kontaktdaten außer den Pflichtangaben im Impressum
-- E-Mail-Adressen bot-sicher einbauen, nie als Klartext-mailto
-  (Mechanismus: `class="js-mail"` + `data-benutzer`/`data-domain`, Zusammenbau in script.js)
-- Beim Befüllen sinnvolle alt-Texte eintragen; derzeit sind sie leer bzw. generisch
-- Rechtstexte sind nur ein Gliederungsgerüst und gehören juristisch geprüft eingesetzt
+## Arbeitsweise
+- Schritt für Schritt vorgehen, Pascal bestätigt jeden Schritt, bevor der nächste kommt.
+- Anfängerfreundlich erklären, keine Vorkenntnisse voraussetzen.
+- Jeden abgeschlossenen Schritt als eigenen Git-Commit festhalten.
