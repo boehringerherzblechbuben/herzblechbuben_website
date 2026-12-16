@@ -1,6 +1,6 @@
 # Herzblechbuben Website
 
-Website der Band Herzblechbuben. Statische Seite, gehostet über GitHub Pages
+Website der Band Böhringer Herzblechbuben. Statische Seite, gehostet über GitHub Pages
 (öffentliches Repository, eigene Domain). Ziel: modern, professionell, responsiv,
 und so schlank, dass jede Datei schnell zu lesen und zu bearbeiten ist.
 
